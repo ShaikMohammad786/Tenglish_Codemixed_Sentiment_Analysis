@@ -247,17 +247,6 @@ python cross_corpus/eval_cross_corpus.py
 python generate_paper_plots.py
 ```
 
----
-
-## 📄 Compiling the Conference Paper
-
-To compile the 10-page camera-ready IEEE conference manuscript from source:
-```bash
-cd architecture/paper
-pdflatex CETTE_Conference_Paper.tex
-pdflatex CETTE_Conference_Paper.tex
-```
-The compiled paper will be written to `architecture/paper/CETTE_Conference_Paper.pdf`.
 
 ---
 
@@ -269,10 +258,9 @@ If you use our code, benchmarks, or methodology in your research, please cite ou
 @inproceedings{mohammad2026cette,
   author    = {Shaik Mohammad and Shaik Abdullah Tayyeb and Panditi Jayakrishna and Prakash Babu Yandrapati},
   title     = {{CETTE}: Complementary-Error Tri-Transformer Ensemble and Dual-Regime Benchmarking for Telugu--English Code-Mixed Sentiment Analysis},
-  booktitle = {Proceedings of the IEEE Conference on Language and Information Technologies},
   year      = {2026},
   address   = {Amaravati, India},
-  publisher = {IEEE}
+  publisher = {7th International Conference on Advances in Information Communication Technology and Computing}
 }
 ```
 
